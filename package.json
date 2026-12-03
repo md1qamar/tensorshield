@@ -1,0 +1,49 @@
+{
+  "name": "tensorshield",
+  "version": "0.1.0",
+  "description": "Zero-LLM local LLM model-file security auditor and clean GGUF rebuilder: inspects GGUF, Safetensors, PyTorch Pickle bytecode, Jinja2 chat templates, and HuggingFace repos without executing weights.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "tensorshield": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "ai-security",
+    "llm-security",
+    "gguf",
+    "safetensors",
+    "pickle",
+    "supply-chain-security",
+    "chat-template",
+    "ssti",
+    "agent-skills",
+    "static-analysis",
+    "sarif",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}
